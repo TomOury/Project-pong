@@ -1,16 +1,14 @@
 import pyxel
 import random
 
-pyxel.init(1350, 700, title="Pong")  # Initialisation de la fenêtre
-
 x = 10
 y = 350
 
 a = 675
 b = 350
 
-v_a = random.choice([-3, 3])
-v_b = random.choice([-3, 3])
+v_a = random.choice([-5, 5])
+v_b = random.choice([-5, 5])
 
 score = 0
 
@@ -71,5 +69,3 @@ def update():
                 b = 350
                 v_a = -3
                 v_b = -3
-
-pyxel.run(update, draw)  # Démarre la boucle principale du jeu
