@@ -24,6 +24,9 @@ def update():
         elif selected_mode == 2:
             return "training"
 
+        elif selected_mode == 3:
+            return "settings"
+
     return None
 
 
@@ -40,6 +43,9 @@ def draw():
             pyxel.text(570, y, "> " + mode, 7)
         else:
             pyxel.text(570, y, mode, 6)
+    return y
+    return mode
+    return i
     # Instructions
     pyxel.text(550, 620, "UP/DOWN : SELECT", 7)
     pyxel.text(550, 640, "ENTER : PLAY", 7)

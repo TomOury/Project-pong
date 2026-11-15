@@ -7,7 +7,7 @@ def draw():
     pyxel.cls(0)
 
     pyxel.text(100, 30, "PONG", 7)
-    pyxel.text(100, 90, "TRAINING", 11)
+    pyxel.text(100, 90, "SETTINGS", 11)
 
     pyxel.text(75, 170, "MODE IN DEVELOPMENT", 6)
 
