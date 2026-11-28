@@ -1,0 +1,6 @@
+---
+description: Délègue le code Pong aux agents du dépôt
+alwaysApply: true
+---
+
+Pour tout changement de gameplay, délègue à l'agent `implementer`, puis à `verifier`, puis à `reviewer`. Leurs consignes sont dans `.cursor/agents/`. Ne lance pas `python3 main.py` : Pyxel a besoin d'un affichage. La vérification est `python3 -m py_compile` sur les fichiers `.py` du jeu.
