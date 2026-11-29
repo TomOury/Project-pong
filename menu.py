@@ -42,6 +42,7 @@ def draw():
             pyxel.rect(550, y - 5, 250, 25, 1)
             pyxel.text(570, y, "> " + mode, 7)
         else:
+            pyxel.rect(550, y - 5, 250, 25, 1)            
             pyxel.text(570, y, mode, 6)
     return y
     return mode
