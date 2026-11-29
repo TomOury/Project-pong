@@ -40,9 +40,9 @@ def draw():
 
         if i == selected_mode:
             pyxel.rect(550, y - 5, 250, 25, 1)
-            pyxel.text(570, y, "> " + mode, 7)
+            pyxel.text(570, y, mode, 7)
         else:
-            pyxel.rect(550, y - 5, 250, 25, 1)            
+            pyxel.rect(550, y - 5, 250, 25, 0)            
             pyxel.text(570, y, mode, 6)
     return y
     return mode
