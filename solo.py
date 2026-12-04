@@ -45,20 +45,20 @@ def update():
     global v_b
     global score
 
-    if pyxel.btn(pyxel.KEY_UP) == True:  # Si la touche flèche haut est pressée
-        y -= 20  # Déplace le paddle vers le haut
-    elif pyxel.btn(pyxel.KEY_DOWN) == True:  # Si la touche flèche bas est pressée
-        y += 20  # Déplace le paddle vers le bas
-    elif pyxel.btn(pyxel.KEY_A) == True:    # deplacement précis, IDEE DE MON CHER COMPATRIOTE ELIOOOOOOOOOOOOOOOOOOOT
+    if pyxel.btn(pyxel.KEY_A) == True:    # deplacement précis, IDEE DE MON CHER COMPATRIOTE ELIOOOOOOOOOOOOOOOOOOOT
         y -= 10
     elif pyxel.btn(pyxel.KEY_D) == True:   
         y += 10
     elif pyxel.btn(pyxel.KEY_UP) == True:
         if pyxel.btn(pyxel.KEY_SHIFT):
             y -= 150
+        else:
+            y -= 20
     elif pyxel.btn(pyxel.KEY_DOWN) == True:
         if pyxel.btn(pyxel.KEY_SHIFT):
             y += 150
+        else:
+            y += 20
 
     if y > 600:
         y = 600
