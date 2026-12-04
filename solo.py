@@ -19,7 +19,8 @@ def reset():
     global x, y
     global a, b
     global score
-
+    v_a = random.choice([-5, 5])
+    v_b = random.choice([-5, 5])
     x = 10
     y = 350
     a = 675
