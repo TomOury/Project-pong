@@ -19,6 +19,8 @@ def reset():
     global x, y
     global a, b
     global score
+    global v_a
+    global v_b
     v_a = random.choice([-5, 5])
     v_b = random.choice([-5, 5])
     x = 10
@@ -47,6 +49,14 @@ def update():
         y -= 20  # Déplace le paddle vers le haut
     elif pyxel.btn(pyxel.KEY_DOWN) == True:  # Si la touche flèche bas est pressée
         y += 20  # Déplace le paddle vers le bas
+    elif pyxel.btn(pyxel.KEY_A) == True:    # deplacement précis, IDEE DE MON CHER COMPATRIOTE ELIOOOOOOOOOOOOOOOOOOOT
+        y -= 10
+    elif pyxel.btn(pyxel.KEY_D) == True:   
+        y += 10
+    elif pyxel.btn(pyxel.KEY_SHIFT) and pyxel.btn(pyxel.KEY_UP) == True:
+        y -= 150
+    elif pyxel.btn(pyxel.KEY_SHIFT) and pyxel.btn(pyxel.KEY_DOWN) == True:
+        y += 150
 
     if y > 600:
         y = 600
