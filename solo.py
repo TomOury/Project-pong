@@ -50,13 +50,13 @@ def update():
     elif pyxel.btn(pyxel.KEY_D) == True:   
         y += 10
     elif pyxel.btn(pyxel.KEY_UP) == True:
-            y -= 20
+        y -= 20
     elif pyxel.btn(pyxel.KEY_DOWN) == True:
-            y += 20
+        y += 20
     elif pyxel.btnp(pyxel.KEY_Z):
-            y -= 150 
+        y -= 150 
     elif pyxel.btnp(pyxel.KEY_S):
-            y += 150
+        y += 150
     if y > 600:
         y = 600
 
