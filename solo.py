@@ -1,6 +1,6 @@
 import pyxel
 import random
-from pyxel import update, btnp
+
 x = 10
 y = 350
 
